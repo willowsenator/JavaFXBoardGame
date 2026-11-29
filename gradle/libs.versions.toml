@@ -1,0 +1,18 @@
+[versions]
+javafx = "27.0.1.1"
+checkstyle = "14.4.0"
+spotbugs = "4.10.5"
+errorprone = "2.53.0"
+sb-contrib = "7.7.4"
+junit = "6.1.3"
+
+[libraries]
+javafx-controls = { module = "org.openjfx:javafx-controls", version.ref = "javafx" }
+checkstyle-tool = { module = "com.puppycrawl.tools:checkstyle", version.ref = "checkstyle" }
+spotbugs-tool = { module = "com.github.spotbugs:spotbugs", version.ref = "spotbugs" }
+errorprone-core = { module = "com.google.errorprone:error_prone_core", version.ref = "errorprone" }
+sb-contrib = { module = "com.mebigfatguy.sb-contrib:sb-contrib", version.ref = "sb-contrib" }
+spotbugs-annotations = { module = "com.github.spotbugs:spotbugs-annotations", version.ref = "spotbugs" }
+junit-jupiter-api = { module = "org.junit.jupiter:junit-jupiter-api", version.ref = "junit" }
+junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine", version.ref = "junit" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher", version.ref = "junit" }

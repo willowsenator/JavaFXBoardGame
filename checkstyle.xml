@@ -15,7 +15,7 @@
 
     <!-- Suppressions Filter -->
     <module name="SuppressionFilter">
-        <property name="file" value="checkstyle-suppressions.xml"/>
+        <property name="file" value="${suppressionFile}" default="checkstyle-suppressions.xml"/>
         <property name="optional" value="true"/>
     </module>
 
