@@ -10,13 +10,13 @@ updates:
         update-types: ["minor", "patch"]
         patterns:
           - "*"
-  - package-ecosystem: "maven"
+  - package-ecosystem: "gradle"
     directories:
       - "/"
     schedule:
       interval: "weekly"
     groups:
-      maven:
+      gradle:
         update-types: ["minor", "patch"]
         patterns:
           - "*"
